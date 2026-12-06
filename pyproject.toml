@@ -1,0 +1,29 @@
+[project]
+name = "rag-with-langchain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "AmanTayal13", email = "ce24btech11003@iith.ac.in" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=1.4.10",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.7.7",
+    "langchain-google-genai>=4.4.3",
+    "langchain-huggingface>=1.2.3",
+    "langchain-text-splitters>=1.1.3",
+    "langgraph>=1.2.25",
+    "pypdf>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.65.0",
+]
+
+[project.scripts]
+rag-with-langchain = "rag_with_langchain:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
