@@ -76,25 +76,6 @@ LangGraph's InMemorySaver maintains conversation state across agent invocations 
 | InMemoryVectorStore | Vector storage and similarity search |
 | PyPDFDirectoryLoader | PDF document loading |
 
-## Project Structure
-
-```text
-Multi-Document-RAG/
-│
-├── app.py
-├── documents/
-├── assets/
-│   ├── architecture.png
-│   └── application.png
-│
-├── .env.example
-├── .gitignore
-├── requirements.txt
-├── pyproject.toml
-├── uv.lock
-└── README.md
-```
-
 ## Installation and Setup
 
 ### Prerequisites
@@ -107,26 +88,13 @@ Multi-Document-RAG/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
-cd Multi-Document-RAG
+git clone https://github.com/AmanTayal13/RAG-with-LangChain.git
 ```
 
 ### 2. Create a virtual environment
 
 ```bash
-uv venv
-```
-
-Activate the environment:
-
-**Linux/macOS:**
-```bash
-source .venv/bin/activate
-```
-
-**Windows:**
-```powershell
-.venv\Scripts\activate
+uv init
 ```
 
 ### 3. Install dependencies
@@ -138,7 +106,7 @@ uv sync
 Alternatively, if using requirements.txt:
 
 ```bash
-uv pip install -r requirements.txt
+uv add requirements.txt
 ```
 
 ### 4. Configure environment variables
@@ -154,7 +122,7 @@ You can obtain an API key through Google AI Studio.
 ### 5. Run the application
 
 ```bash
-uv run streamlit run app.py
+streamlit run RAG.py
 ```
 
 The application will open in your browser.
@@ -191,7 +159,3 @@ Potential areas for further development include:
 - Improved document management and session isolation.
 - Support for additional document formats.
 - More robust citation validation.
-
-## License
-
-This project is open-source. Add an appropriate license if you intend to permit reuse and redistribution.
